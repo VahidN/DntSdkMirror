@@ -83,6 +83,25 @@ archive.z02
 
 <!---->
 
+**کانال دات‌نت 10.0:**
+|فایل|حجم|تاریخ ارائه|
+|---|---|---|
+|[windowsdesktop-runtime-10.0.16-win-x64.zip](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/windowsdesktop-runtime-10.0.16-win-x64.zip)|12.4 MB|1405/09/17|
+|[windowsdesktop-runtime-10.0.16-win-x64.z01](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/windowsdesktop-runtime-10.0.16-win-x64.z01)|47.2 MB|1405/09/17|
+|[dotnet-sdk-10.0.405-win-x64.zip](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-sdk-10.0.405-win-x64.zip)|29.2 MB|1405/09/17|
+|[dotnet-sdk-10.0.405-win-x64.z04](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-sdk-10.0.405-win-x64.z04)|47.2 MB|1405/09/17|
+|[dotnet-sdk-10.0.405-win-x64.z03](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-sdk-10.0.405-win-x64.z03)|47.2 MB|1405/09/17|
+|[dotnet-sdk-10.0.405-win-x64.z02](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-sdk-10.0.405-win-x64.z02)|47.2 MB|1405/09/17|
+|[dotnet-sdk-10.0.405-win-x64.z01](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-sdk-10.0.405-win-x64.z01)|47.2 MB|1405/09/17|
+|[dotnet-runtime-10.0.16-win-x64.zip](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-runtime-10.0.16-win-x64.zip)|30.2 MB|1405/09/17|
+|[dotnet-hosting-10.0.16-win.zip](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-hosting-10.0.16-win.zip)|22.8 MB|1405/09/17|
+|[dotnet-hosting-10.0.16-win.z02](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-hosting-10.0.16-win.z02)|47.2 MB|1405/09/17|
+|[dotnet-hosting-10.0.16-win.z01](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-hosting-10.0.16-win.z01)|47.2 MB|1405/09/17|
+|[aspnetcore-runtime-10.0.16-win-x64.zip](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/aspnetcore-runtime-10.0.16-win-x64.zip)|10.9 MB|1405/09/17|
+
+
+
+
 **کانال دات‌نت 11.0:**
 |فایل|حجم|تاریخ ارائه|
 |---|---|---|
@@ -99,25 +118,6 @@ archive.z02
 |[dotnet-hosting-11.0.1-win.z02](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/11.0/dotnet-hosting-11.0.1-win.z02)|47.2 MB|1405/09/17|
 |[dotnet-hosting-11.0.1-win.z01](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/11.0/dotnet-hosting-11.0.1-win.z01)|47.2 MB|1405/09/17|
 |[aspnetcore-runtime-11.0.1-win-x64.zip](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/11.0/aspnetcore-runtime-11.0.1-win-x64.zip)|11 MB|1405/09/17|
-
-
-
-
-**کانال دات‌نت 10.0:**
-|فایل|حجم|تاریخ ارائه|
-|---|---|---|
-|[windowsdesktop-runtime-10.0.16-win-x64.zip](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/windowsdesktop-runtime-10.0.16-win-x64.zip)|12.4 MB|1405/09/17|
-|[windowsdesktop-runtime-10.0.16-win-x64.z01](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/windowsdesktop-runtime-10.0.16-win-x64.z01)|47.2 MB|1405/09/17|
-|[dotnet-sdk-10.0.405-win-x64.zip](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-sdk-10.0.405-win-x64.zip)|29.2 MB|1405/09/17|
-|[dotnet-sdk-10.0.405-win-x64.z04](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-sdk-10.0.405-win-x64.z04)|47.2 MB|1405/09/17|
-|[dotnet-sdk-10.0.405-win-x64.z03](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-sdk-10.0.405-win-x64.z03)|47.2 MB|1405/09/17|
-|[dotnet-sdk-10.0.405-win-x64.z02](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-sdk-10.0.405-win-x64.z02)|47.2 MB|1405/09/17|
-|[dotnet-sdk-10.0.405-win-x64.z01](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-sdk-10.0.405-win-x64.z01)|47.2 MB|1405/09/17|
-|[dotnet-runtime-10.0.16-win-x64.zip](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-runtime-10.0.16-win-x64.zip)|30.2 MB|1405/09/17|
-|[dotnet-hosting-10.0.16-win.zip](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-hosting-10.0.16-win.zip)|22.8 MB|1405/09/17|
-|[dotnet-hosting-10.0.16-win.z02](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-hosting-10.0.16-win.z02)|47.2 MB|1405/09/17|
-|[dotnet-hosting-10.0.16-win.z01](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/dotnet-hosting-10.0.16-win.z01)|47.2 MB|1405/09/17|
-|[aspnetcore-runtime-10.0.16-win-x64.zip](https://github.com/VahidN/DntSdkMirror/raw/refs/heads/main/sdks/10.0/aspnetcore-runtime-10.0.16-win-x64.zip)|10.9 MB|1405/09/17|
 
 
 
